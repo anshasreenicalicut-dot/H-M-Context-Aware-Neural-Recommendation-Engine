@@ -1,0 +1,15 @@
+{
+    "transactions": {
+        "original": 31788324,
+        "cleaned": 31788324,
+        "removed": 0
+    },
+    "customers": {
+        "original": 1371980,
+        "cleaned": 1371980
+    },
+    "articles": {
+        "original": 105542,
+        "cleaned": 105542
+    }
+}
