@@ -1,0 +1,11 @@
+{
+    "cutoff_date": "2020-05-05",
+    "train_transactions": 25414130,
+    "test_transactions": 6374194,
+    "train_users": 1240163,
+    "train_items": 91798,
+    "cold_start_users": 122118,
+    "cold_start_items": 12749,
+    "unknown_customers": 0,
+    "unknown_articles": 0
+}
