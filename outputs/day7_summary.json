@@ -1,0 +1,7 @@
+{
+  "oov_index": 0,
+  "known_user_count": 1371980,
+  "known_item_count": 105542,
+  "user_embedding_input_dim": 1371981,
+  "item_embedding_input_dim": 105543
+}
