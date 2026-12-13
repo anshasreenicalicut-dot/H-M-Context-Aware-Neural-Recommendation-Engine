@@ -1,0 +1,13 @@
+{
+    "Recall@5": 0.0036292573981016193,
+    "NDCG@5": 0.0027823120267128397,
+    "Recall@10": 0.0064209938581797875,
+    "NDCG@10": 0.0036819685732686837,
+    "Recall@20": 0.01423785594639866,
+    "NDCG@20": 0.00561758888726344,
+    "validation_queries": 5000,
+    "evaluated_queries": 3582,
+    "skipped_queries": 1418,
+    "candidate_catalog_size": 45613,
+    "evaluation_coverage": 0.7164
+}
