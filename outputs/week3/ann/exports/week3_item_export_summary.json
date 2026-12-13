@@ -1,0 +1,7 @@
+{
+  "item_count": 104547,
+  "embedding_dimension": 32,
+  "ann_index": "C:\\Users\\Ansha TV\\Desktop\\HM_Recommendation\\outputs\\week3\\ann\\items_hnsw.index",
+  "article_ids": "C:\\Users\\Ansha TV\\Desktop\\HM_Recommendation\\outputs\\week3\\ann\\article_ids.json",
+  "index_type": "FAISS IndexHNSWFlat"
+}
