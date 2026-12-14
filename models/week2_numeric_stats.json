@@ -1,0 +1,57 @@
+{
+  "age": {
+    "median": 31.0,
+    "mean": 36.02823,
+    "std": 12.910489397028384
+  },
+  "historical_purchase_count": {
+    "median": 20.0,
+    "mean": 41.71069,
+    "std": 64.7905590252669
+  },
+  "days_since_previous_purchase": {
+    "median": 18.0,
+    "mean": 43.867765,
+    "std": 69.99334321380316
+  },
+  "is_first_purchase": {
+    "median": 0.0,
+    "mean": 0.15569,
+    "std": 0.3625621066195498
+  },
+  "purchase_day": {
+    "median": 4.0,
+    "mean": 4.158005,
+    "std": 1.9880943595742415
+  },
+  "purchase_month": {
+    "median": 6.0,
+    "mean": 6.495715,
+    "std": 3.278297633673897
+  },
+  "purchase_day_of_month": {
+    "median": 17.0,
+    "mean": 16.228955,
+    "std": 8.96599891555078
+  },
+  "purchase_year": {
+    "median": 2019.0,
+    "mean": 2019.19938,
+    "std": 0.6635433799301182
+  },
+  "purchase_quarter": {
+    "median": 2.0,
+    "mean": 2.501425,
+    "std": 1.0708938805705808
+  },
+  "is_weekend": {
+    "median": 0.0,
+    "mean": 0.288195,
+    "std": 0.4529234677882549
+  },
+  "price": {
+    "median": 0.025406779661016947,
+    "mean": 0.02775504288135594,
+    "std": 0.019263609171341373
+  }
+}
