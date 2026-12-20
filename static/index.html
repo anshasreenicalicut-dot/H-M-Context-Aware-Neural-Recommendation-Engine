@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>H&M | Context-Aware Recommendation Engine</title>
+  <link rel="stylesheet" href="/static/dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="hm">H&amp;M</span><span>Context-Aware Recommendation Engine</span></div>
+    <div class="status-group">
+      <span class="status" id="apiStatus"><i></i> Checking API</span>
+      <span class="status muted" id="redisStatus">Redis status unknown</span>
+      <span class="status muted" id="indexStatus">Index status unknown</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">PERSONALIZED SHOPPING INTELLIGENCE</p>
+      <h1>Personalized fashion recommendations</h1>
+      <p class="sub">Two-tower neural network <b>·</b> Redis feature store <b>·</b> FAISS nearest-neighbour search <b>·</b> FastAPI</p>
+    </section>
+
+    <section class="search-panel">
+      <form id="recommendForm">
+        <label class="sr-only" for="customerId">Customer ID</label>
+        <input id="customerId" name="customerId" value="" placeholder="Enter customer ID" autocomplete="off" required>
+        <label class="sr-only" for="topK">Number of recommendations</label>
+        <select id="topK" name="topK">
+          <option value="5">Top 5</option>
+          <option value="10">Top 10</option>
+          <option value="12" selected>Top 12</option>
+          <option value="20">Top 20</option>
+        </select>
+        <button id="recommendButton" type="submit">Recommend</button>
+      </form>
+      <div class="try-row">
+        <span>Try:</span>
+        <button class="quick" data-mode="existing" type="button">Existing customer</button>
+        <button class="quick" data-mode="new" type="button">New customer (no purchases)</button>
+        <button class="quick" data-mode="unknown" type="button">Unknown customer</button>
+      </div>
+      <p class="hint" id="modeHint">Enter a real customer ID stored in Redis to request personalized recommendations.</p>
+    </section>
+
+    <section class="results-head">
+      <div>
+        <h2 id="resultsTitle">Recommended for this customer</h2>
+        <p id="customerCaption">Your recommendations will appear here.</p>
+      </div>
+      <div class="result-meta">
+        <span class="tag" id="strategyTag">Waiting for request</span>
+        <span class="latency" id="latency">— ms</span>
+      </div>
+    </section>
+
+    <div id="message" class="message" role="status">Enter a customer ID and select Recommend.</div>
+    <section id="productGrid" class="product-grid" aria-live="polite"></section>
+  </main>
+
+  <footer>H&amp;M Context-Aware Recommendation Engine <span>·</span> Academic project demonstration</footer>
+  <script src="/static/dashboard.js" defer></script>
+</body>
+</html>
